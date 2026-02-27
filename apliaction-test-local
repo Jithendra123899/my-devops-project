@@ -1,0 +1,14 @@
+# Install dependencies
+npm install
+
+# Test the application
+npm test
+
+# Run the application (optional - to see if it works)
+# Note: You'll need to run on a different port since 80 requires sudo
+PORT=3000 npm start
+
+# In another terminal, test it:
+curl localhost:3000/health
+
+
